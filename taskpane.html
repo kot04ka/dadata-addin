@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<meta http-equiv="X-UA-Compatible" content="IE=Edge" />
+<title>DaData — организации по ИНН</title>
+<script src="https://appsforoffice.microsoft.com/lib/1/hosted/office.js"></script>
+<style>
+  body { font-family: "Segoe UI", Arial, sans-serif; margin: 14px; font-size: 13px; color: #222; }
+  h1 { font-size: 15px; margin: 0 0 12px 0; }
+  button {
+    display: block; width: 100%; margin-bottom: 8px; padding: 9px;
+    font-size: 13px; cursor: pointer; border: 1px solid #0078a0; border-radius: 4px;
+    background: #0078a0; color: #fff;
+  }
+  button:hover { background: #005f80; }
+  button:disabled { opacity: 0.5; cursor: default; }
+  #btnSettings { background: #fff; color: #0078a0; }
+  #status { margin-top: 12px; color: #444; white-space: pre-wrap; line-height: 1.4; }
+  .hint { font-size: 11px; color: #777; margin-top: 16px; }
+</style>
+</head>
+<body>
+  <h1>DaData — организации по ИНН</h1>
+  <button id="btnGetData">Получить данные</button>
+  <button id="btnRefreshAll">Обновить всё</button>
+  <button id="btnSettings">Настройки (API-ключ)</button>
+  <div id="status"></div>
+  <div class="hint">
+    Колонка A — ИНН (с строки 2). B–F заполняются автоматически:
+    название, статус, вид деятельности, адрес, часовой пояс.
+  </div>
+  <script src="taskpane.js"></script>
+</body>
+</html>
